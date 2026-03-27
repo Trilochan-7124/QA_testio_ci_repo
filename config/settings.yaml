@@ -1,0 +1,27 @@
+environment: qa
+
+qa:
+  base_url: "https://test.io/"
+  api_base_url: "https://jsonplaceholder.typicode.com"
+  api_token: ""
+  browser: "chrome"
+  headless: false
+  timeouts:
+    page_load_ms: 15000
+    action_ms: 5000
+  etl:
+    source_path: "data/etl/source_users.json"
+    expected_path: "data/etl/expected_users.json"
+
+ci:
+  base_url: "https://test.io/"
+  api_base_url: "https://jsonplaceholder.typicode.com"
+  api_token: ""
+  browser: "chromium"
+  headless: true
+  timeouts:
+    page_load_ms: 20000
+    action_ms: 7000
+  etl:
+    source_path: "data/etl/source_users.json"
+    expected_path: "data/etl/expected_users.json"

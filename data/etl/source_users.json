@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1001,
+    "first_name": "Asha",
+    "last_name": "Verma",
+    "email": "ASHA.VERMA@example.org",
+    "status": "ACTIVE"
+  },
+  {
+    "id": 1002,
+    "first_name": "Rohan",
+    "last_name": "Shah",
+    "email": "Rohan.Shah@example.org",
+    "status": "INACTIVE"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1001,
+    "full_name": "Asha Verma",
+    "email": "asha.verma@example.org",
+    "is_active": true
+  },
+  {
+    "id": 1002,
+    "full_name": "Rohan Shah",
+    "email": "rohan.shah@example.org",
+    "is_active": false
+  }
+]
